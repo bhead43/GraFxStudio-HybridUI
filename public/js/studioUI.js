@@ -17,10 +17,10 @@ const projectName = 'End User view';
 const uiOptions = {
     widgets: {
         downloadButton: {
-            visible: false,
+            visible: true,
         },
         backButton: {
-            visible: true
+            visible: false
         },
     }
 }
