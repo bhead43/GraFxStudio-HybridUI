@@ -1,0 +1,193 @@
+{
+    "states": {
+        "texas": {
+            "providers": [
+                "Nationwide",
+                "Geico",
+                "Progressive"
+            ],
+            "addresses": [
+                "0103 Alamo St, San Antonio, TX",
+                "523 Redwater Rd, Texarkana, TX",
+                "1845 Constitution Ave, Austin, TX"
+            ]
+        },
+        "illinois": {
+            "providers": [
+                "Progressive"
+            ],
+            "addresses": [
+                "123 Example St, Chicago, IL",
+                "1717 Insurance Blvd, Springfield, IL",
+                "098 Sample Rd, Aurora, IL"
+            ]
+        },
+        "new-york": {
+            "providers": [
+                "Allstate",
+                "Farmers",
+                "Geico"
+            ],
+            "addresses": [
+                "174 7th St, Buffalo, NY",
+                "8723 Cool Rd, Albany, NY",
+                "888 Main St, New York City, NY"
+            ]
+        },
+        "california": {
+            "providers": [
+                "Allstate",
+                "Nationwide"
+            ],
+            "addresses": [
+                "111 Johnson St, San Diego, CA",
+                "22 Business Blvd, Sacramento, CA",
+                "5435 19th St, Los Angeles, CA"
+            ]
+        }
+    },
+    "providers": {
+        "allstate": {
+            "plans": [
+                {
+                    "name": "Basic liability",
+                    "id": "allstate1"
+                },
+                {
+                    "name": "Full coverage",
+                    "id": "allstate2"
+                }
+            ]
+        },
+        "farmers": {
+            "plans": [
+                {
+                    "name": "Liability",
+                    "id": "farmers1"
+                },
+                {
+                    "name": "Complete coverage",
+                    "id": "farmers2"
+                },
+                {
+                    "name": "Complete+ coverage",
+                    "id": "farmers3"
+                }
+            ]
+        },
+        "geico": {
+            "plans": [
+                {
+                    "name": "Basic liability",
+                    "id": "geico1"
+                },
+                {
+                    "name": "Full coverage",
+                    "id": "geico2"
+                }
+            ]
+        },
+        "nationwide": {
+            "plans": [
+                {
+                    "name": "Nationwide basic",
+                    "id": "nation1"
+                },
+                {
+                    "name": "Nationwide premium",
+                    "id": "nation2"
+                }
+            ]
+        },
+        "progressive": {
+            "plans": [
+                {
+                    "name": "Basic",
+                    "id": "prog1"
+                },
+                {
+                    "name": "Plus",
+                    "id": "prog2"
+                },
+                {
+                    "name": "Plus premium",
+                    "id": "prog3"
+                }
+            ]
+        }
+    },
+    "plans": {
+        "allstate1": {
+            "name": "Basic liability",
+            "id": "allstate1",
+            "cost": "200",
+            "details": "State minimum liablity insurance;Covers costs for damages to other vehicles;25% discount for each additional vehicle added to policy"
+        },
+        "allstate2": {
+            "name": "Full coverage",
+            "id": "allstate2",
+            "cost": "800",
+            "details": "Full coverage for any damages;Covers any damage to your vehicle;30% discount for each additional vehicle added to policy"
+        },
+        "farmers1": {
+            "name": "Liability",
+            "id": "farmers1",
+            "cost": "150",
+            "details": "Basic liability coverage;Covers costs for damanges to other vehicles;Quick and easy registration"
+        },
+        "farmers2": {
+            "name": "Complete coverage",
+            "id": "farmers2",
+            "cost": "700",
+            "details": "Full coverage for any damages;Covers costs for any damages to your vehicle in an accident;Quick and easy registration"
+        },
+        "farmers3": {
+            "name": "Complete+ coverage",
+            "id": "farmers3",
+            "cost": "900",
+            "details": "Full coverage for any damanges, + rental insurace;Covers any costs sustained in an accident, and includes up to 30 days of rental coverage;Rentals must be filled by Enterprise"
+        },
+        "geico1": {
+            "name": "Basic liability",
+            "id": "geico1",
+            "cost": "230",
+            "details": "State minimum liablity insurance;Covers costs for damages to other vehicles;Save 15% or more"
+        },
+        "geico2": {
+            "name": "Full coverage",
+            "id": "geico2",
+            "cost": "810",
+            "details": "Full coverage for any damages;Covers any damage to your vehicle;Save 15% or more"
+        },
+        "nation1": {
+            "name": "Nationwide basic",
+            "id": "nation1",
+            "cost": "225",
+            "details": "Minimum liability coverage;Protect yourself from unexpected accidents;Switching is easy!"
+        },
+        "nation2": {
+            "name": "Nationwide premium",
+            "id": "nation2",
+            "cost": "930",
+            "details": "Full coverage for any damages;Covers any damage to your vehicle;We promise we won't immediately deem your car totaled!"
+        },
+        "prog1": {
+            "name": "Basic",
+            "id": "prog1",
+            "cost": "130",
+            "details": "Minimum liabilty coverage;Covers costs for damages to other vehicles;You legally have to have at least this"
+        },
+        "prog2": {
+            "name": "Plus",
+            "id": "prog2",
+            "cost": "330",
+            "details": "Minimum liabilty coverage, plus some other stuff;Covers costs for damages to other vehicles, + rental coverage;Bundle home insurance and save 10%!"
+        },
+        "prog3": {
+            "name": "Plus premium",
+            "id": "prog3",
+            "cost": "730",
+            "details": "Full coverage;Covers all costs from auto accidents;We have a multi-vehicle discount policy! Ask about it at your nearest Progressive agent's office"
+        }
+    }
+}
